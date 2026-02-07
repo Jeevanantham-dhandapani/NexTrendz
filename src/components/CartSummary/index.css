@@ -1,0 +1,22 @@
+.cart-summery-bg-container {
+  align-self: flex-end;
+  padding: 20px;
+}
+.order-total-text {
+  font-family: 'Roboto';
+  color: #616e7c;
+}
+.order-amount {
+  color: #171f46;
+}
+.checkout-btn {
+  background-color: #0b69ff;
+  color: #ffffff;
+  font-family: 'Roboto';
+  border-radius: 5px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}

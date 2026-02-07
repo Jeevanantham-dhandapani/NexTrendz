@@ -1,0 +1,16 @@
+.cart-list {
+  padding-left: 0px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.remove-all {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  cursor: pointer;
+  font-family: 'Roboto';
+  color: #0b69ff;
+  align-self: flex-end;
+  padding: 20px;
+}

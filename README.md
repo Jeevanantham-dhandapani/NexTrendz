@@ -182,6 +182,7 @@ Use these files to complete the implementation:
 > - Don't change the component folder names as those are the files being imported into the tests.
 > - **Do not remove the pre-filled code**
 > - Want to quickly review some of the concepts you’ve been learning? Take a look at the Cheat Sheets.
+> - Click for Check Live Demo https://jevecomsample.ccbp.tech/
 =======
 # NexTrendz
 >>>>>>> cc5230912b3834ef6b7502457247298b4db3c7f9
